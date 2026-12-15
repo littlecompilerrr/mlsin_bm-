@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#160d18">
+<title>private_message.exe</title>
+<style>
+:root{--bg:#100b12;--panel:#1b1420;--line:#39283b;--pink:#ff79b7;--red:#ff647c;--text:#f8eaf2;--muted:#ad9aaa;--green:#9be6bd}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#432039 0,transparent 55%),var(--bg);color:var(--text);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;padding:18px 12px 30px}
+main{width:min(100%,720px);margin:0 auto}
+.top{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:11px;margin:0 0 13px;letter-spacing:.5px}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 12px #ff647c}
+.window{background:#17111b;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 22px 70px #0008}
+.bar{height:42px;display:flex;align-items:center;gap:7px;padding:0 13px;background:#211825;border-bottom:1px solid var(--line)}
+.circle{width:10px;height:10px;border-radius:50%;background:#ff647c}.circle:nth-child(2){background:#ffc56b}.circle:nth-child(3){background:#83d6a8}
+.filename{margin-left:8px;color:#c8b5c9;font-size:11px}
+.content{padding:clamp(18px,5vw,34px)}
+.label{font-size:10px;color:var(--pink);letter-spacing:1.7px;text-transform:uppercase}
+h1{font-size:clamp(24px,7vw,38px);line-height:1.15;margin:13px 0;color:#fff}
+.sub{color:var(--muted);font-size:12px;line-height:1.7;margin:0 0 22px}
+.step{display:flex;gap:7px;margin:0 0 17px}
+.step span{height:4px;flex:1;border-radius:8px;background:#39283b}
+.step span.active{background:var(--pink);box-shadow:0 0 9px #ff79b777}
+.panel{background:#0e0a10;border:1px solid #35263a;border-radius:13px;padding:clamp(17px,4vw,24px);min-height:185px;display:flex;flex-direction:column;justify-content:center}
+.promptline{font-size:11px;color:var(--green);margin-bottom:15px}
+.question{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:clamp(22px,6vw,34px);font-weight:850;line-height:1.25;color:#fff0f6;overflow-wrap:anywhere}
+.emojis{font-size:29px;letter-spacing:4px;margin-top:15px}
+.actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:17px}
+button{width:100%;min-height:49px;border:1px solid #75405a;border-radius:11px;background:#351b2a;color:#ffdce9;font:750 13px ui-monospace,monospace;padding:12px 15px;cursor:pointer;touch-action:manipulation}
+button.primary{background:var(--pink);color:#24101b;border-color:var(--pink)}
+button:active{transform:scale(.985)}
+.hidden{display:none!important}
+.codebox{background:#0e0a10;border:1px solid #35263a;border-radius:12px;padding:14px 13px;line-height:1.8;overflow-wrap:anywhere}
+.line{display:block;font-size:11px;color:#a995aa}
+.promptcode{color:var(--green)}.key{color:#d6a4ff}.value{color:#ff9ebd}
+.message{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:clamp(15px,3.8vw,18px);line-height:1.9;color:#fff1f6;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0 5px}
+.cursor{display:inline-block;width:8px;height:17px;background:var(--pink);vertical-align:middle;animation:blink .8s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+.reply{min-height:25px;color:#ff9dbf;font-size:12px;line-height:1.6;margin-top:13px}
+.foot{text-align:center;font-size:10px;color:#806e82;margin:14px 0}
+@media(min-width:520px){.actions.two{grid-template-columns:1fr 1fr}}
+@media(max-width:360px){body{padding:12px 9px}.content{padding:16px 12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+</style>
+</head>
+<body>
+<main>
+ <div class="top"><span class="dot"></span> PRIVATE BUILD // ACCESS: ONE PERSON ONLY</div>
+ <section class="window">
+  <div class="bar"><span class="circle"></span><span class="circle"></span><span class="circle"></span><span class="filename">private_message.exe</span></div>
+  <div class="content">
+   <div class="label">⚠ emotional debugging session</div>
+   <div class="step" id="progress"><span class="active"></span><span></span><span></span><span></span></div>
+
+   <section id="intro">
+    <div class="promptline">visitor@private-message:~$ ./start.sh</div>
+    <div class="question" id="question">HI.</div>
+    <div class="emojis" id="emojis">👀💗</div>
+    <div class="actions">
+      <button class="primary" id="next">LANJUT →</button>
+    </div>
+   </section>
+
+   <section id="final" class="hidden">
+    <h1>OKE, SEKARANG <span style="color:var(--red)">BACA.</span> 😡</h1>
+    <p class="sub">Kamu sudah sampai di pesan terakhir. Jangan di-skip, baca sampai selesai.</p>
+    <div class="codebox">
+      <span class="line"><span class="promptcode">const</span> <span class="key">pesanAku</span> = <span class="value">`</span></span>
+      <div class="message" id="message"></div><span class="cursor" id="cursor"></span>
+      <span class="line"><span class="value">`</span>;</span>
+      <span class="line"><span class="promptcode">return</span> <span class="key">tolong_dipahami</span>;</span>
+    </div>
+    <div class="actions two">
+      <button class="primary" id="readAgain">↻ BACA LAGI</button>
+      <button id="acknowledge">😤 PESAN DITERIMA?</button>
+    </div>
+    <div class="reply" id="reply" aria-live="polite"></div>
+   </section>
+  </div>
+ </section>
+ <div class="foot">made from scratch · private version · khusus satu orang ♡</div>
+</main>
+<script>
+const stages = [
+ {text:'HI.',emoji:'👀💗'},
+ {text:'PUAS?',emoji:'😐❓'},
+ {text:'MASIH MAU BIKIN JEALOUS?',emoji:'😒💢'},
+ {text:'MAU NGEBACOT LAGI?',emoji:'😤😡'}
+];
+let stageIndex=0;
+const question=document.getElementById('question');
+const emojis=document.getElementById('emojis');
+const bars=[...document.querySelectorAll('#progress span')];
+document.getElementById('next').addEventListener('click',()=>{
+ stageIndex++;
+ if(stageIndex<stages.length){
+  question.textContent=stages[stageIndex].text;
+  emojis.textContent=stages[stageIndex].emoji;
+  bars.forEach((bar,i)=>bar.classList.toggle('active',i<=stageIndex));
+  document.getElementById('next').textContent=stageIndex===stages.length-1?'LIHAT PESAN TERAKHIR →':'LANJUT →';
+ }else{
+  document.getElementById('intro').classList.add('hidden');
+  document.getElementById('final').classList.remove('hidden');
+  bars.forEach(bar=>bar.classList.add('active'));
+  typeMessage();
+ }
+});
+const message = `puas gak bicaranya? puas ga ngeresponnya juga? kalo belum puas bilang aja. gua tu bukan over, tapi ngerti ga sih maksud gua gimana? kaya gua tu harus bilang ke lu berkali kali. Gua ga permasalahin lu jawab iya aja, tapi yang namanya jealous emang diliat dari sekedar kata kata aja? bilang gua kalo belum puas!`;
+const target=document.getElementById('message'),cursor=document.getElementById('cursor');
+let typingTimer;
+function typeMessage(){
+ clearInterval(typingTimer);target.textContent='';cursor.style.display='inline-block';let i=0;
+ typingTimer=setInterval(()=>{target.textContent+=message.charAt(i);i++;if(i>=message.length){clearInterval(typingTimer);cursor.style.display='none';}},24);
+}
+document.getElementById('readAgain').addEventListener('click',()=>{typeMessage();document.getElementById('reply').textContent='';});
+document.getElementById('acknowledge').addEventListener('click',()=>{
+ document.getElementById('reply').textContent='Pesan diterima. Sekarang baca dan pahami baik-baik. 😡💗';
+});
+</script>
+</body>
+</html>
