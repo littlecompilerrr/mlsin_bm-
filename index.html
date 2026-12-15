@@ -2,122 +2,75 @@
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#160d18">
-<title>private_message.exe</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jangan Bikin Aku Jealous</title>
 <style>
-:root{--bg:#100b12;--panel:#1b1420;--line:#39283b;--pink:#ff79b7;--red:#ff647c;--text:#f8eaf2;--muted:#ad9aaa;--green:#9be6bd}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#432039 0,transparent 55%),var(--bg);color:var(--text);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;padding:18px 12px 30px}
-main{width:min(100%,720px);margin:0 auto}
-.top{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:11px;margin:0 0 13px;letter-spacing:.5px}
-.dot{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 12px #ff647c}
-.window{background:#17111b;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 22px 70px #0008}
-.bar{height:42px;display:flex;align-items:center;gap:7px;padding:0 13px;background:#211825;border-bottom:1px solid var(--line)}
-.circle{width:10px;height:10px;border-radius:50%;background:#ff647c}.circle:nth-child(2){background:#ffc56b}.circle:nth-child(3){background:#83d6a8}
-.filename{margin-left:8px;color:#c8b5c9;font-size:11px}
-.content{padding:clamp(18px,5vw,34px)}
-.label{font-size:10px;color:var(--pink);letter-spacing:1.7px;text-transform:uppercase}
-h1{font-size:clamp(24px,7vw,38px);line-height:1.15;margin:13px 0;color:#fff}
-.sub{color:var(--muted);font-size:12px;line-height:1.7;margin:0 0 22px}
-.step{display:flex;gap:7px;margin:0 0 17px}
-.step span{height:4px;flex:1;border-radius:8px;background:#39283b}
-.step span.active{background:var(--pink);box-shadow:0 0 9px #ff79b777}
-.panel{background:#0e0a10;border:1px solid #35263a;border-radius:13px;padding:clamp(17px,4vw,24px);min-height:185px;display:flex;flex-direction:column;justify-content:center}
-.promptline{font-size:11px;color:var(--green);margin-bottom:15px}
-.question{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:clamp(22px,6vw,34px);font-weight:850;line-height:1.25;color:#fff0f6;overflow-wrap:anywhere}
-.emojis{font-size:29px;letter-spacing:4px;margin-top:15px}
-.actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:17px}
-button{width:100%;min-height:49px;border:1px solid #75405a;border-radius:11px;background:#351b2a;color:#ffdce9;font:750 13px ui-monospace,monospace;padding:12px 15px;cursor:pointer;touch-action:manipulation}
-button.primary{background:var(--pink);color:#24101b;border-color:var(--pink)}
-button:active{transform:scale(.985)}
-.hidden{display:none!important}
-.codebox{background:#0e0a10;border:1px solid #35263a;border-radius:12px;padding:14px 13px;line-height:1.8;overflow-wrap:anywhere}
-.line{display:block;font-size:11px;color:#a995aa}
-.promptcode{color:var(--green)}.key{color:#d6a4ff}.value{color:#ff9ebd}
-.message{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:clamp(15px,3.8vw,18px);line-height:1.9;color:#fff1f6;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0 5px}
-.cursor{display:inline-block;width:8px;height:17px;background:var(--pink);vertical-align:middle;animation:blink .8s steps(2,start) infinite}
-@keyframes blink{to{visibility:hidden}}
-.reply{min-height:25px;color:#ff9dbf;font-size:12px;line-height:1.6;margin-top:13px}
-.foot{text-align:center;font-size:10px;color:#806e82;margin:14px 0}
-@media(min-width:520px){.actions.two{grid-template-columns:1fr 1fr}}
-@media(max-width:360px){body{padding:12px 9px}.content{padding:16px 12px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+:root{--pink:#ff5d91;--hot:#ff2e69;--ink:#241522;--cream:#fff3f7}
+*{box-sizing:border-box} body{margin:0;background:#170f20;color:#fff;font-family:system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh;display:grid;place-items:center;padding:16px}
+.game{width:min(100%,520px);min-height:760px;background:linear-gradient(160deg,#33203d,#171321 70%);border:1px solid #68435f;border-radius:28px;overflow:hidden;box-shadow:0 20px 70px #0009;position:relative}
+.top{display:flex;justify-content:space-between;padding:16px 20px;color:#ffd9e6;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+.scene{margin:0 16px;height:245px;border-radius:20px;background:linear-gradient(#6b4b7c 0 48%,#34233e 48%);position:relative;overflow:hidden;border:1px solid #946b8b}
+.window{position:absolute;top:20px;left:24px;width:120px;height:92px;border:7px solid #f5c8df;background:linear-gradient(135deg,#ffb9d4,#8e83c7);border-radius:8px}
+.desk{position:absolute;bottom:48px;left:0;right:0;height:15px;background:#9a6079}.desk:after{content:"";position:absolute;top:15px;left:22%;width:10px;height:65px;background:#70455e;box-shadow:230px 0 #70455e}
+.person{position:absolute;bottom:60px;width:68px;height:112px;border-radius:35px 35px 12px 12px;background:#ff9cba;display:grid;place-items:start center}
+.person:before{content:"";position:absolute;top:-22px;width:55px;height:58px;border-radius:48%;background:#ffd7c8;border:4px solid #55314e;z-index:1}
+.person:after{content:"";position:absolute;top:-27px;width:64px;height:34px;border-radius:48% 48% 18% 18%;background:#4b2948;z-index:2}
+.her{left:35%;background:#b7a0f5}.her:after{background:#39253e}
+/* Valerie: tomboy look — short textured hair, loose dark hoodie and straight pants */
+.me{right:12%;background:#343044;border-radius:20px 20px 8px 8px;width:74px}
+.me:before{width:54px;height:56px;border:0;background:#e9b99f;top:-22px;border-radius:45% 45% 42% 42%}
+.me:after{top:-27px;width:62px;height:28px;border-radius:18px 18px 8px 8px;background:#302333;box-shadow:-7px 10px 0 -2px #302333,7px 10px 0 -2px #302333}
+.me .label{background:#251d31;color:#ffd5e4}
+.me:where(*){}
+.label{position:absolute;bottom:12px;font-size:11px;background:#1d1425c9;padding:5px 9px;border-radius:20px}
+.me{box-shadow:inset 0 -12px 0 #292536}
+.me .label{z-index:4}
+.me:focus{outline:0}
+.chatbubble{position:absolute;top:22px;right:18px;max-width:175px;background:#fff0f6;color:#49283e;padding:10px 12px;border-radius:14px;font-size:12px;box-shadow:0 4px 15px #21132766}
+.scene.home{background:linear-gradient(#694c76 0 55%,#49324d 55%)}.sofa{position:absolute;bottom:34px;left:8%;width:84%;height:78px;border-radius:24px 24px 12px 12px;background:#bd7195}.lamp{position:absolute;right:35px;top:28px;width:9px;height:110px;background:#f6d1e1}.lamp:before{content:"";position:absolute;top:-12px;left:-23px;width:55px;height:35px;background:#ffd9a8;clip-path:polygon(20% 0,80% 0,100% 100%,0 100%)}
+.panel{padding:20px 22px 24px}.eyebrow{color:#ff9dbd;font-size:11px;letter-spacing:2px;font-weight:800}.title{font-size:26px;line-height:1.15;margin:7px 0 12px}.dialogue{color:#f9eaf1;line-height:1.6;font-size:15px;min-height:120px}.choices{display:grid;gap:10px;margin-top:18px}.choice,.next{border:1px solid #a75b83;background:#49263f;color:white;border-radius:14px;padding:13px 15px;text-align:left;font-size:14px;cursor:pointer}.choice:hover,.next:hover{background:#673453}.next{background:linear-gradient(90deg,#ff4f86,#c84b9b);border:0;text-align:center;font-weight:800;width:100%;margin-top:14px}
+.heart{position:absolute;font-size:26px;animation:float 2s ease-in-out infinite;opacity:.9}.h1{left:12%;top:40%}.h2{right:12%;top:30%;animation-delay:.4s}.h3{left:48%;top:12%;animation-delay:.8s}
+@keyframes float{50%{transform:translateY(-16px) rotate(12deg)}}
+.burst{font-size:54px;display:inline-block;animation:beat .55s infinite alternate;filter:drop-shadow(0 0 14px #ff2e69)}
+@keyframes beat{to{transform:scale(1.22) rotate(8deg)}}
+.footer{padding:0 22px 18px;color:#b99bad;font-size:11px;text-align:center}
+@media(max-width:390px){.game{min-height:720px}.scene{height:220px}.title{font-size:23px}}
 </style>
 </head>
 <body>
-<main>
- <div class="top"><span class="dot"></span> PRIVATE BUILD // ACCESS: ONE PERSON ONLY</div>
- <section class="window">
-  <div class="bar"><span class="circle"></span><span class="circle"></span><span class="circle"></span><span class="filename">private_message.exe</span></div>
-  <div class="content">
-   <div class="label">⚠ emotional debugging session</div>
-   <div class="step" id="progress"><span class="active"></span><span></span><span></span><span></span></div>
-
-   <section id="intro">
-    <div class="promptline">visitor@private-message:~$ ./start.sh</div>
-    <div class="question" id="question">HI.</div>
-    <div class="emojis" id="emojis">👀💗</div>
-    <div class="actions">
-      <button class="primary" id="next">LANJUT →</button>
-    </div>
-   </section>
-
-   <section id="final" class="hidden">
-    <h1>OKE, SEKARANG <span style="color:var(--red)">BACA.</span> 😡</h1>
-    <p class="sub">Kamu sudah sampai di pesan terakhir. Jangan di-skip, baca sampai selesai.</p>
-    <div class="codebox">
-      <span class="line"><span class="promptcode">const</span> <span class="key">pesanAku</span> = <span class="value">`</span></span>
-      <div class="message" id="message"></div><span class="cursor" id="cursor"></span>
-      <span class="line"><span class="value">`</span>;</span>
-      <span class="line"><span class="promptcode">return</span> <span class="key">tolong_dipahami</span>;</span>
-    </div>
-    <div class="actions two">
-      <button class="primary" id="readAgain">↻ BACA LAGI</button>
-      <button id="acknowledge">😤 PESAN DITERIMA?</button>
-    </div>
-    <div class="reply" id="reply" aria-live="polite"></div>
-   </section>
-  </div>
+<main class="game">
+ <div class="top"><span>♡ Valerie's little game</span><span id="level">LEVEL 01</span></div>
+ <section class="scene" id="scene">
+  <div class="window"></div><div class="desk"></div>
+  <div class="person her"><span class="label">Dia</span></div>
+  <div class="person me"><span class="label">Valerie</span></div>
+  <div class="chatbubble" id="bubble">“Hahaha, iyaaa.”</div>
+  <span class="heart h1">♡</span><span class="heart h2">♡</span><span class="heart h3">♡</span>
  </section>
- <div class="foot">made from scratch · private version · khusus satu orang ♡</div>
+ <section class="panel">
+  <div class="eyebrow" id="eyebrow">SCENE 01 · DI TEMPAT KERJA</div>
+  <h1 class="title" id="title">Katanya cuma ngobrol…</h1>
+  <div class="dialogue" id="dialogue">Dia lagi kerja. Tapi dari kejauhan, Valerie melihat dia asyik ngobrol dan ketawa sama seseorang. Valerie berusaha biasa aja… tapi hatinya mulai panas.</div>
+  <div class="choices" id="choices">
+   <button class="choice" onclick="choose(0)">“Oh, seru banget ya ngobrolnya?”</button>
+   <button class="choice" onclick="choose(1)">Diam, tapi ekspresi udah berubah.</button>
+   <button class="choice" onclick="choose(2)">“Aku di sini, kamu sadar nggak?”</button>
+  </div>
+  <button class="next" id="next" hidden onclick="advance()">LANJUT →</button>
+ </section>
+ <div class="footer">A tiny story made by Valerie · pilih respons untuk melanjutkan</div>
 </main>
 <script>
-const stages = [
- {text:'HI.',emoji:'👀💗'},
- {text:'PUAS?',emoji:'😐❓'},
- {text:'MASIH MAU BIKIN JEALOUS?',emoji:'😒💢'},
- {text:'MAU NGEBACOT LAGI?',emoji:'😤😡'}
+const scenes=[
+ {level:"LEVEL 01",eyebrow:"SCENE 01 · DI TEMPAT KERJA",title:"Katanya cuma ngobrol…",bubble:"“Hahaha, iyaaa.”",text:"Dia lagi kerja. Tapi dari kejauhan, Valerie melihat dia asyik ngobrol dan ketawa sama seseorang. Valerie berusaha biasa aja… tapi hatinya mulai panas.",choices:["“Oh, seru banget ya ngobrolnya?”","Diam, tapi ekspresi udah berubah.","“Aku di sini, kamu sadar nggak?”"],responses:["Seru banget sampai lupa kalau ada Valerie yang nunggu kabar?","Valerie menatap layar. Ngetik… hapus… ngetik lagi.","Aku nggak minta kamu berhenti ngobrol sama orang. Aku cuma pengin kamu peka."]},
+ {level:"LEVEL 02",eyebrow:"SCENE 02 · DI RUMAH",title:"Masih lanjut ngobrol?",bubble:"“Eh, cerita lagi dong!”",text:"Malamnya, dia di rumah. Ada seseorang yang menelepon dan obrolannya panjang banget. Valerie melihat dia tertawa lagi. Senyum Valerie perlahan hilang.",choices:["“Kayaknya asyik banget, ya.”","“Aku ganggu nggak kalau mau ngobrol?”","Tarik napas. Jangan meledak dulu."],responses:["Aku di sini, tapi rasanya kayak nggak dianggap ada.","Kenapa sama orang lain bisa sepanjang itu, sementara aku harus nunggu?","Valerie mencoba tenang. Tapi rasa jealous-nya makin numpuk."]},
+ {level:"LEVEL 03",eyebrow:"SCENE 03 · HATI MULAI MELEDAK",title:"AKU UDAH NGEHOLD TERUS.",bubble:"💬 “Bentar ya, lagi ngobrol.”",text:"Valerie akhirnya nggak bisa pura-pura santai. Bukan karena dia nggak boleh punya teman. Tapi karena Valerie merasa harus berkali-kali menjelaskan hal yang sama, sementara perasaannya seperti nggak ditangkap.",choices:["Keluarkan semua yang dipendam.","Bilang jujur tanpa menyakiti.","Minta dia benar-benar mendengarkan."],responses:["PUAS GAK BICARANYA? PUAS GA NGERESPONNYA JUGA? KALO BELUM PUAS BILANG AJA. GUA TU BUKAN OVER, TAPI NGERTI GA SIH MAKSUD GUA GIMANA? KAYA GUA TU HARUS BILANG KE LU BERKALI KALI.","Gua nggak masalah lu ngobrol sama orang lain. Tapi tolong peka sama perasaan gua juga. Jealous itu bukan cuma soal kata-kata.","Gua cuma pengin lu ngerti tanpa gua harus ngulang terus. Tolong jangan bikin gua merasa sendirian dalam hubungan ini."]},
+ {level:"FINAL",eyebrow:"FINAL SCENE · PESAN DARI VALERIE",title:"Bukan mau ngelarang kamu.",bubble:"♡",text:"Valerie menatap dia. Marah, jealous, kecewa—semuanya campur aduk. Tapi di balik itu, ada satu hal yang ingin dia sampaikan: dia ingin dimengerti dan dianggap penting.",choices:["Buka pesan terakhir dari Valerie."],responses:["Gua sayang sama lu. Makanya hal-hal kecil bisa kepikiran dan bikin gua jealous. Gua nggak minta lu jauhin semua orang. Gua cuma minta lu ngerti batas, peka, dan jangan bikin gua harus terus-terusan minta hal yang sama. Kalau ada yang bikin gua nggak nyaman, dengerin dulu ya. Gua juga lagi belajar buat ngomong baik-baik. ❤️"]}
 ];
-let stageIndex=0;
-const question=document.getElementById('question');
-const emojis=document.getElementById('emojis');
-const bars=[...document.querySelectorAll('#progress span')];
-document.getElementById('next').addEventListener('click',()=>{
- stageIndex++;
- if(stageIndex<stages.length){
-  question.textContent=stages[stageIndex].text;
-  emojis.textContent=stages[stageIndex].emoji;
-  bars.forEach((bar,i)=>bar.classList.toggle('active',i<=stageIndex));
-  document.getElementById('next').textContent=stageIndex===stages.length-1?'LIHAT PESAN TERAKHIR →':'LANJUT →';
- }else{
-  document.getElementById('intro').classList.add('hidden');
-  document.getElementById('final').classList.remove('hidden');
-  bars.forEach(bar=>bar.classList.add('active'));
-  typeMessage();
- }
-});
-const message = `puas gak bicaranya? puas ga ngeresponnya juga? kalo belum puas bilang aja. gua tu bukan over, tapi ngerti ga sih maksud gua gimana? kaya gua tu harus bilang ke lu berkali kali. Gua ga permasalahin lu jawab iya aja, tapi yang namanya jealous emang diliat dari sekedar kata kata aja? bilang gua kalo belum puas!`;
-const target=document.getElementById('message'),cursor=document.getElementById('cursor');
-let typingTimer;
-function typeMessage(){
- clearInterval(typingTimer);target.textContent='';cursor.style.display='inline-block';let i=0;
- typingTimer=setInterval(()=>{target.textContent+=message.charAt(i);i++;if(i>=message.length){clearInterval(typingTimer);cursor.style.display='none';}},24);
-}
-document.getElementById('readAgain').addEventListener('click',()=>{typeMessage();document.getElementById('reply').textContent='';});
-document.getElementById('acknowledge').addEventListener('click',()=>{
- document.getElementById('reply').textContent='Pesan diterima. Sekarang baca dan pahami baik-baik. 😡💗';
-});
+let current=0;
+function choose(i){const s=scenes[current];document.getElementById('dialogue').textContent=s.responses[i];document.getElementById('choices').hidden=true;document.getElementById('next').hidden=false;}
+function advance(){if(current<scenes.length-1){current++;render()}else{document.getElementById('title').textContent="END OF GAME · OPEN WHEN YOU'RE READY";document.getElementById('dialogue').textContent="Makasih udah main sampai akhir. Ini bukan soal siapa yang boleh kamu ajak ngobrol. Ini tentang Valerie yang pengin perasaannya didengar. — Valerie ❤️";document.getElementById('choices').hidden=true;document.getElementById('next').hidden=true;}}
+function render(){const s=scenes[current];document.getElementById('level').textContent=s.level;document.getElementById('eyebrow').textContent=s.eyebrow;document.getElementById('title').textContent=s.title;document.getElementById('bubble').textContent=s.bubble;document.getElementById('dialogue').textContent=s.text;document.getElementById('choices').innerHTML=s.choices.map((c,i)=>`<button class="choice" onclick="choose(${i})">${c}</button>`).join('');document.getElementById('choices').hidden=false;document.getElementById('next').hidden=true;const scene=document.getElementById('scene');scene.className='scene'+(current===1?' home':'');scene.querySelector('.heart').textContent=current===2?'💥':'♡';}
 </script>
 </body>
 </html>
